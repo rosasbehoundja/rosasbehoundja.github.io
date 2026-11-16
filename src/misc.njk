@@ -8,6 +8,16 @@ permalink: /misc/index.html
 <main id="main" class="misc-page">
   <section class="hero section-shadow"><div class="hero-body"><div class="container is-max-desktop px-5">
     <div class="misc-section-layout misc-section-left">
+    <img class="misc-section-art" src="/assets/media/imgs/misc/presentationsmooth.jpg" alt="Doge wearing a suit and hat" loading="lazy">
+    <div class="misc-section-content"><h2 class="tiny-section-header mb-6 mt-1" id="presentations">PRESENTATIONS &amp; TALKS</h2>
+    <div class="content is-family-secondary has-text-grey-dark project-bullets"><ul>
+      {% for talk in collections.talks %}
+      <li>{{ talk.data.title }} ({{ talk.data.year }}){% if talk.data.presenters %}, {{ talk.data.presenters | safe }}{% endif %} — {{ talk.data.event }}{% if talk.data.links.length %} [{% for link in talk.data.links %}{% if not loop.first %}, {% endif %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}]{% endif %}</li>
+      {% else %}<li>Presentations coming soon.</li>{% endfor %}
+    </ul></div></div></div>
+  </div></div></section>
+  <section class="hero section-shadow"><div class="hero-body"><div class="container is-max-desktop px-5">
+    <div class="misc-section-layout misc-section-left">
     <img class="misc-section-art" src="/assets/media/imgs/misc/projects.jpeg" alt="Cartoon robot working at a laptop" loading="lazy">
     <div class="misc-section-content"><h2 class="tiny-section-header mb-6 mt-1" id="projects">PROJECTS</h2>
     <div class="content is-family-secondary has-text-grey-dark project-bullets"><ul>
@@ -21,7 +31,7 @@ permalink: /misc/index.html
     </ul></div></div></div>
   </div></div></section>
   <section class="hero section-shadow"><div class="hero-body"><div class="container is-max-desktop px-5">
-    <div class="misc-section-layout misc-section-right">
+    <div class="misc-section-layout misc-section-left">
     <img class="misc-section-art" src="/assets/media/imgs/misc/reading.jpeg" alt="Snoopy reading a book" loading="lazy">
     <div class="misc-section-content"><h2 class="tiny-section-header mb-6 mt-1" id="favorite-links">FAVORITE LINKS</h2>
     {% if favoriteLinks.length %}

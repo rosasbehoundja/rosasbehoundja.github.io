@@ -8,5 +8,5 @@ What I'm up to now :
 - I also conduct research part-time at <img class="inline-logo" src="/assets/media/imgs/logos/friareafrica_logo.jpeg" alt="" style="height: 1.3em;">[FRIARE Africa](https://www.linkedin.com/company/friareafrica/home/) working on explainable AI, bias assessment, and bias mitigation in machine learning models and datasets.
 
 I'm currently applying to research-oriented MSc./PhD programs in Applied Mathematics, Computer Science or Industrial Engineering for Fall 2027.
-I'm curious about research in machine learning and combinatorial optimization (maybe computer vision too) with applications
+I'm curious about intersection of machine learning and combinatorial optimization (computer vision might interest me too) with applications
 in healthcare, industry and the environment (e.g,  agriculture, climate resilience).

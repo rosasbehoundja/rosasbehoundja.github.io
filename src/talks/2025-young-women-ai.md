@@ -3,7 +3,7 @@ title: "Young Woman, Take the Lead in Shaping Your Future with AI"
 year: 2025
 order: 2
 event: "Young Girls’ Leadership Camp, Ouidah, Bénin"
-presenters: "with Marie Paule Lima"
+presenters: 'with <a href="https://www.linkedin.com/in/marie-paule-lima-">Marie Paule Lima</a>'
 emoji: 👩🏾‍💻
 links:
   - label: Post
