@@ -31,9 +31,14 @@ body { color: #333; font-size: 1.125rem; font-weight: 500; line-height: 1.6; }
 .misc-section-content > :last-child { margin-bottom: 0; }
 @media (max-width: 768px) {
   .misc-link-grid { grid-template-columns: 1fr; }
-  .misc-section-layout { grid-template-columns: 68px minmax(0, 1fr); gap: .9rem; }
-  .misc-section-right { grid-template-columns: minmax(0, 1fr) 68px; }
-  .misc-section-art { width: 68px; height: 68px; }
+  /* Stack the section art above the text so the text keeps the full width. */
+  .misc-section-layout, .misc-section-right { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .misc-section-right .misc-section-art, .misc-section-right .misc-section-content { grid-column: 1; grid-row: auto; }
+  .misc-section-art { width: 64px; height: 64px; }
+  .misc-section-content .project-bullets ul { margin-left: 1.1em; }
+  /* Interior nav: let the page links and social icons wrap instead of widening the page. */
+  .navigation-bar > .column { min-width: 0; }
+  .navigation-bar .tabs ul { flex-wrap: wrap; flex-shrink: 1; min-width: 0; }
   .publication-year-group { display: block; margin: 0; }
   .publication-year-group > .publication-year-column,
   .publication-year-group > .publication-year-items { width: 100%; padding: 0 .75rem; }
