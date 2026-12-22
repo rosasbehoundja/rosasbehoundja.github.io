@@ -13,6 +13,6 @@ links:
   - label: FRIARE Africa
     icon: fab fa-linkedin
     iconColor: has-text-info
-    url: https://www.linkedin.com/company/friareafrica/home/
+    url: https://www.friare.org/
 permalink: false
 ---

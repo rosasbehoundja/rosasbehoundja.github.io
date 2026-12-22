@@ -5,7 +5,7 @@ I also spent a summer working under Dr. [Jeremiah Olamijuwon](https://scholar.go
 
 What I'm up to now : 
 - I'm a Research Engineer at <img class="inline-logo" src="/assets/media/imgs/logos/logoAi4Innov.jpeg" alt="" style="height: 1.3em;">[Ai4Innov](https://www.ai4innov.com/) working closely with Dr. [Gilles Hacheme](https://scholar.google.com/citations?hl=en&user=yMMUBIUAAAAJ) on geospatial AI.
-- I also conduct research part-time at <img class="inline-logo" src="/assets/media/imgs/logos/friareafrica_logo.jpeg" alt="" style="height: 1.3em;">[FRIARE Africa](https://www.linkedin.com/company/friareafrica/home/) working on explainable AI, bias assessment, and bias mitigation in machine learning models and datasets.
+- I also conduct research part-time at <img class="inline-logo" src="/assets/media/imgs/logos/friareafrica_logo.jpeg" alt="" style="height: 1.3em;">[FRIARE Africa](https://www.friare.org/) working on explainable AI, bias assessment, and bias mitigation in machine learning models and datasets.
 
 I'm currently applying to research-oriented MSc./PhD programs in Applied Mathematics, Computer Science or Industrial Engineering for Fall 2027.
 I'm curious about intersection of machine learning and combinatorial optimization (computer vision might interest me too) with applications
